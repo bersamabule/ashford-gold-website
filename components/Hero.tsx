@@ -1,13 +1,17 @@
+// components/Hero.tsx
 import Image from "next/image";
 import Link from "next/link";
+import type { Route } from "next";
+
+type CTAType = { href: Route; label: string };
 
 export default function Hero({
   title, dek, ctaPrimary, ctaSecondary
 }: {
   title: string;
   dek: string;
-  ctaPrimary: { href: string; label: string };
-  ctaSecondary: { href: string; label: string };
+  ctaPrimary: CTAType;
+  ctaSecondary: CTAType;
 }) {
   return (
     <section className="relative">
@@ -19,7 +23,6 @@ export default function Hero({
           <Link href={ctaSecondary.href} className="btn btn-outline">{ctaSecondary.label}</Link>
         </div>
       </div>
-      {/* Optional hero media area reserved for color coordination helper */}
       <div className="h-1 bg-ag-gold/30" aria-hidden />
     </section>
   );

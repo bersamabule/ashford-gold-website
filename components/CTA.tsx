@@ -1,5 +1,8 @@
+// components/CTA.tsx
 import Link from "next/link";
-export default function CTA({ href, label }: { href: string; label: string }) {
+import type { Route } from "next";
+
+export default function CTA({ href, label }: { href: Route; label: string }) {
   return (
     <div className="card p-8 md:p-10 flex items-center justify-between gap-4 flex-col md:flex-row">
       <div>
