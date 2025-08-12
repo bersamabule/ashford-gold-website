@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630">
+  <rect width="1200" height="630" fill="#0B0B0C"/>
+  <rect x="60" y="60" width="1080" height="510" rx="24" fill="#16171A" stroke="#C6A86B" stroke-width="4"/>
+  <text x="100" y="240" font-size="72" fill="#C6A86B" font-family="Georgia, 'Times New Roman', serif">Ashford Gold</text>
+  <text x="100" y="320" font-size="40" fill="#F5F4EF" font-family="Arial, Helvetica, sans-serif">In a fractured world, build what cannot be broken.</text>
+</svg>

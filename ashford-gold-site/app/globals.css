@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ag-black: #0B0B0C;
+  --ag-ink: #16171A;
+  --ag-gold: #C6A86B;
+  --ag-ivory: #F5F4EF;
+  --ag-slate: #7A808A;
+  --ag-signal: #2B6F6D;
+}
+
+html, body, #__next { height: 100%; }
+body { @apply bg-ag-black text-ag-ivory; }
+
+/* Accessible focus rings */
+:focus-visible {
+  outline: 2px solid var(--ag-signal);
+  outline-offset: 2px;
+}
+
+/* Button primitives */
+.btn {
+  @apply inline-flex items-center justify-center rounded-2xl px-5 py-3 text-sm font-medium transition;
+}
+.btn-gold {
+  background: var(--ag-gold);
+  color: #0B0B0C;
+}
+.btn-gold:hover { filter: brightness(1.05); }
+.btn-gold:active { filter: brightness(0.98); }
+.btn-outline {
+  color: var(--ag-gold);
+  border: 1px solid var(--ag-gold);
+  background: transparent;
+}
+.btn-outline:hover { background: rgba(198,168,107,0.08); }
+
+/* Card */
+.card {
+  @apply bg-ag-ink rounded-2xl shadow-soft;
+}
+
+/* Typography helpers */
+.h1 { @apply font-display text-4xl md:text-6xl leading-tight tracking-tight; }
+.h2 { @apply font-display text-3xl md:text-4xl leading-snug tracking-tight; }
+.dek { @apply text-base md:text-lg text-ag-slate; }
+.meta { @apply text-xs uppercase tracking-wide text-ag-slate; }
+
+/* Container */
+.container-x {
+  @apply max-w-6xl mx-auto px-4 md:px-6;
+}
+
+/* Skip link */
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+  width: auto;
+  height: auto;
+  padding: .5rem .75rem;
+  background: var(--ag-ivory);
+  color: var(--ag-black);
+  border-radius: .5rem;
+}
+
+img { color: transparent; } /* prevent blue tint for missing alt in some browsers */

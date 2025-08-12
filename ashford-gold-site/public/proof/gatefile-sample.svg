@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200">
+  <rect width="900" height="1200" fill="#F5F4EF"/>
+  <rect x="40" y="40" width="820" height="1120" fill="#ffffff" stroke="#C6A86B" stroke-width="2"/>
+  <text x="60" y="120" font-size="28" fill="#0B0B0C" font-family="Arial, Helvetica, sans-serif">GateFile Sample — Redacted</text>
+  <rect x="60" y="160" width="780" height="40" fill="#16171A" />
+  <rect x="60" y="220" width="780" height="40" fill="#16171A" />
+  <rect x="60" y="280" width="780" height="40" fill="#16171A" />
+  <rect x="60" y="340" width="780" height="40" fill="#16171A" />
+  <text x="60" y="420" font-size="16" fill="#7A808A" font-family="Arial, Helvetica, sans-serif">Live-task clip (blurred). Timestamps and proctoring meta redacted.</text>
+  <rect x="60" y="450" width="780" height="360" fill="#7A808A" opacity="0.25"/>
+  <text x="60" y="860" font-size="14" fill="#7A808A" font-family="Arial, Helvetica, sans-serif">No certificates. Decision-grade performance evidence only.</text>
+</svg>
